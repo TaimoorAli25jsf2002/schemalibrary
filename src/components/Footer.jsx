@@ -6,7 +6,7 @@ export default function Footer({ darkMode }) {
         <p className={darkMode ? 'text-gray-400' : 'text-gray-600'}>
           Assignment by Taimoor Ali —{" "}
           <a
-            href="https://github.com/your-github-username/your-repo"
+            href="https://github.com/TaimoorAli25jsf2002/schemalibrary"
             target="_blank"
             rel="noopener noreferrer"
             className="underline hover:text-blue-500"
